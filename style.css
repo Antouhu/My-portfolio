@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef3ff;
+}
+
+/* Navigation */
+nav {
+    background: #4a6cf7;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.card {
+    background: white;
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.skills .skill-tag {
+    background: #4a6cf7;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 20px;
+    margin-right: 8px;
+    display: inline-block;
+}
+
+/* Achievement Button */
+.gallery-btn {
+    padding: 10px 20px;
+    background: #4a6cf7;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.gallery-btn:hover {
+    background: #3957d8;
+}
+
+/* MODAL BACKGROUND */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    overflow-y: auto;
+}
+
+/* Close Button */
+.close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Modal Images */
+.modal-content img {
+    width: 80%;
+    max-width: 700px;
+    margin: 20px auto;
+    display: block;
+    border-radius: 10px;
+    border: 3px solid white;
+}
